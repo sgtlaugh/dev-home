@@ -10,6 +10,7 @@ interface Settings {
 
 const store = new Store<Settings>({
   name: "dev-home-settings",
+  configFileMode: 0o600,
   schema: {
     jiraBaseUrl: {
       type: "string",
